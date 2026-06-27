@@ -1,0 +1,11 @@
+opencv-python
+numpy
+ultralytics
+torch
+torchvision
+librosa
+sounddevice
+scipy
+matplotlib
+requests
+flask
